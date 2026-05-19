@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ArrowRight } from "lucide-react";
+import { Send } from "lucide-react";
 import { config } from "@/lib/config";
 import { track } from "@/lib/analytics";
 
@@ -32,7 +32,7 @@ export function CTA() {
             className="mt-8 inline-flex items-center justify-center gap-2 rounded-button bg-accent px-8 py-3.5 text-base font-semibold text-background transition-all hover:bg-accent-hover hover:shadow-glow-strong"
           >
             Получить ключ в Telegram
-            <ArrowRight className="h-4 w-4" />
+            <Send className="h-4 w-4" />
           </a>
 
           <p className="mt-4 text-xs text-text-muted/70">
