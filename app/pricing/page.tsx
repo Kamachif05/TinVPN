@@ -13,7 +13,7 @@ export default function PricingPage() {
       <section className="bg-background pb-12">
         <div className="mx-auto max-w-7xl px-4 text-center lg:px-8">
           <h1 className="text-3xl font-bold tracking-tight text-white sm:text-4xl">
-            Тарифы
+            Тарифы <span className="text-accent">— скоро</span>
           </h1>
           <p className="mt-3 text-text-muted">
             Оплата пока недоступна. Получите ключ бесплатно в боте{" "}
